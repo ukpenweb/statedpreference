@@ -1,0 +1,33 @@
+Choice Set,Attribute,Option A,Option B
+Set 1,Time it takes,20 minutes,35 minutes
+Set 1,Cost,₦500,₦250
+Set 1,Arrival uncertainty,±5 minutes,±15 minutes
+Set 1,Your choice,☐ Option A,☐ Option B
+Set 2,Time it takes,35 minutes,45 minutes
+Set 2,Cost,₦350,₦600
+Set 2,Arrival uncertainty,±15 minutes,±10 minutes
+Set 2,Your choice,☐ Option A,☐ Option B
+Set 3,Time it takes,20 minutes,40 minutes
+Set 3,Cost,₦250,₦100
+Set 3,Arrival uncertainty,±5 minutes,±10 minutes
+Set 3,Your choice,☐ Option A,☐ Option B
+Set 4,Time it takes,20 minutes,20 minutes
+Set 4,Cost,₦100,₦300
+Set 4,Arrival uncertainty,±15 minutes,±10 minutes
+Set 4,Your choice,☐ Option A,☐ Option B
+Set 5,Time it takes,45 minutes,20 minutes
+Set 5,Cost,₦300,₦250
+Set 5,Arrival uncertainty,±5 minutes,±15 minutes
+Set 5,Your choice,☐ Option A,☐ Option B
+Set 6,Time it takes,30 minutes,20 minutes
+Set 6,Cost,₦250,₦500
+Set 6,Arrival uncertainty,±10 minutes,±10 minutes
+Set 6,Your choice,☐ Option A,☐ Option B
+Set 7,Time it takes,20 minutes,20 minutes
+Set 7,Cost,₦450,₦300
+Set 7,Arrival uncertainty,±10 minutes,±15 minutes
+Set 7,Your choice,☐ Option A,☐ Option B
+Set 8,Time it takes,25 minutes,45 minutes
+Set 8,Cost,₦450,₦250
+Set 8,Arrival uncertainty,±10 minutes,±10 minutes
+Set 8,Your choice,☐ Option A,☐ Option B
